@@ -1,0 +1,132 @@
+
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majida Joaillerie</title
+        >
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        MAJIDA
+        <span>JOAILLERIE</span>
+    </div>
+
+    <nav>
+        
+        
+
+        <a href="#collection">Collection</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-btn" onclick="showCart()">
+        Mon panier (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="accueil">
+    <div class="hero-content">
+        <p>COLLECTION EXCLUSIVE</p>
+        <h1>La beauté dans chaque détail</h1>
+        <p>Découvrez l'élégance et le luxe de nos bijoux.</p>
+        <a href="#collection" class="main-btn">
+            Découvrir la collection
+        </a>
+    </div>
+</section>
+
+<section class="collection" id="collection">
+
+    <h2>Notre Collection</h2>
+    <p class="subtitle">Des bijoux pour chaque moment précieux</p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="bague.jpg" alt="Bague élégante">
+            <h3>Bague Élégante</h3>
+            <p>10 000 DH</p>
+            <button onclick="addToCart('Bague Élégante',10000,'images/bague.jpg')">
+                Ajouter au panier
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="colier.jpg" alt="Collier chic">
+            <h3>Collier Chic</h3>
+            <p>200 000 DH</p>
+            <button onclick="addToCart('Collier Chic',200000,'images/colier.jpg')">
+                Ajouter au panier
+            </button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet.jpg" alt="Bracelet luxe">
+            <h3>Bracelet Luxe</h3>
+            <p>40 000 DH</p>
+            <button onclick="addToCart('Bracelet Luxe',40000,'images/bracelet.jpg')">
+                Ajouter au panier
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="apropos">
+    <h2>À propos de Majida Joaillerie</h2>
+    <p>
+        Majida Joaillerie vous propose une collection
+        raffinée de bijoux élégants et intemporels.
+        L'élégance commence par un détail.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Bienvenue chez Majida Joaillerie</p>
+    <a href="https://wa.me/" class="main-btn">
+        Nous contacter sur WhatsApp
+    </a>
+    
+</section>
+
+<footer>
+    <p>© 2026 Majida Joaillerie - Tous droits réservés</p>
+</footer>
+
+<!-- PANIER -->
+<div id="cart-modal" class="cart-modal">
+
+    <div class="cart-content">
+
+        <button class="close-cart" onclick="closeCart()">×</button>
+
+        <h2>Mon Panier</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            Total : <span id="cart-total">0 DH</span>
+        </div>
+
+        <button class="continue-btn" onclick="closeCart()">
+            Continuer mes achats
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
